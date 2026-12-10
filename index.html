@@ -559,19 +559,6 @@ We provide multi-modal raw sensory data including active vision, passive vision,
 </tbody>
 </table>
 
-<details>
-<summary>Playing ROS 1 bags with earlier image topic names</summary>
-<p>If <code>rosbag info</code> shows the earlier names, use these remappings to publish the images on the Table 4 topics during playback.</p>
-<pre><code>rosbag play sequence.bag \
-  /stereo/infra1/compressed:=/stereo/left_image/compressed \
-  /stereo/infra2/compressed:=/stereo/right_image/compressed \
-  /stereo/monocular/compressed:=/stereo/rgb_image/compressed \
-  /dvs/image_raw/compressed:=/dvs/rgb_image/compressed \
-  /dvs/event_rendering/compressed:=/dvs/event_image/compressed \
-  /robotview/monocular:=/robotview/rgb_image \
-  /waterview/monocular:=/waterview/rgb_image</code></pre>
-</details>
-
 </div>
 
   
